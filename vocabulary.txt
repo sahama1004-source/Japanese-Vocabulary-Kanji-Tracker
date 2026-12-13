@@ -1,0 +1,4 @@
+図書館,としょかん,Library,N5
+学校,がっこう,School,N5
+食べる,たべる,To Eat,N5
+飲む,のむ,To Drink,N5
